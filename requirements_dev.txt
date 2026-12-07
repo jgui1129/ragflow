@@ -26,7 +26,7 @@ elastic-transport==8.12.0
 elasticsearch==8.12.1
 elasticsearch-dsl==8.12.0
 et-xmlfile==1.1.0
-filelock==3.13.1
+filelock==4.3.0
 fastembed==0.2.6
 FlagEmbedding==1.2.5
 Flask==3.0.2
